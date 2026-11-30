@@ -24,7 +24,7 @@
   text-decoration: none;
   background: var(--surface);
   border: 2px solid var(--line-strong);
-  box-shadow: var(--shadow-sm);
+  box-shadow: 3px 3px 0 var(--line-strong);
 }
 
 .tab:hover {

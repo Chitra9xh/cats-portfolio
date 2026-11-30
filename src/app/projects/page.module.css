@@ -28,7 +28,7 @@
 .entry {
   background: var(--surface);
   border: 2px solid var(--line-strong);
-  box-shadow: var(--shadow-md);
+  box-shadow: 5px 5px 0 var(--line-strong);
   padding: 18px 20px;
 }
 
@@ -118,7 +118,7 @@
   padding: 8px 14px;
   text-decoration: none;
   border: 2px solid var(--line-strong);
-  box-shadow: var(--shadow-sm);
+  box-shadow: 3px 3px 0 var(--line-strong);
 }
 
 .noLink {

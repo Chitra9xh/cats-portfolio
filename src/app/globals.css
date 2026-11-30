@@ -14,7 +14,7 @@
   font-display: swap;
 }
 
-}
+
 
 @font-face {
   font-family: "Deltarune";
@@ -25,20 +25,20 @@
 }
 
 :root {
-  --bg: var(--bg);
+  --bg: #14161c;
   --surface: #1b1e26;
   --ink: #eef0e6;
   --ink-soft: #c8cad2;
   --ink-dim: #9aa0ad;
   --ink-faint: #8a90a0;
-  --accent: var(--accent);
-  --accent-2: var(--accent-2);
+  --accent: #e0a458;
+  --accent-2: #8fae52;
   --line: #3a4050;
-  --line-strong: var(--line-strong);
+  --line-strong: #0a0b0e;
 
   --container: 760px;
-  --shadow-sm: var(--shadow-sm);
-  --shadow-md: var(--shadow-md);
+  --shadow-sm: 3px 3px 0 var(--line-strong);
+  --shadow-md: 5px 5px 0 var(--line-strong);
 
   --font-pixel: "Geist Pixel", monospace;
   --font-body: "Geist Sans", system-ui, sans-serif;
