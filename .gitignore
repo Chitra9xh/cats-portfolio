@@ -33,6 +33,6 @@ verify-build.sh
 .vscode/
 .idea/
 
-internal/dev/notes/logs/archive/LOGBOOK.md
+/local
 
 
