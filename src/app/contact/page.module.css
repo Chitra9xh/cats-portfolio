@@ -31,7 +31,7 @@
   align-items: center;
   gap: 12px;
   background: var(--surface);
-  border: 2px solid var(--line-strong);
+  border: 2px solid var(--line);
   box-shadow: 4px 4px 0 var(--line-strong);
   padding: 16px 18px;
   text-decoration: none;
