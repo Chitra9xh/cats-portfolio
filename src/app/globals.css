@@ -14,12 +14,6 @@
   font-display: swap;
 }
 
-@font-face {
-  font-family: "desc_font";
-  src: url("/fonts/arial-dmatrix.otf") format("opentype");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
 }
 
 @font-face {
@@ -34,15 +28,20 @@
   --bg: #14161c;
   --surface: #1b1e26;
   --ink: #eef0e6;
+  --ink-soft: #c8cad2;
   --ink-dim: #9aa0ad;
+  --ink-faint: #8a90a0;
   --accent: #e0a458;
   --accent-2: #8fae52;
-  --line: #2c3038;
-  --line-strong: #0e1015; 
+  --line: #3a4050;
+  --line-strong: #0a0b0e;
 
+  --container: 760px;
+  --shadow-sm: 3px 3px 0 var(--line-strong);
+  --shadow-md: 5px 5px 0 var(--line-strong);
 
   --font-pixel: "Geist Pixel", monospace;
---font-body: "desc_font", sans-serif;
+  --font-body: "Geist Sans", system-ui, sans-serif;
 
   color-scheme: dark;
 }
@@ -66,7 +65,8 @@ body {
   background: var(--bg);
   color: var(--ink);
   font-family: var(--font-body);
-  line-height: 1.55;
+  font-size: 16px;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
 
