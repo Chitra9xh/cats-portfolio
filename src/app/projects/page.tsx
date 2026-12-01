@@ -45,15 +45,11 @@ export default function ProjectsPage() {
               ))}
             </div>
 
-            {/* No dead links: only render a link if one actually
-                exists in the data. Otherwise show the status as the
-                closing line instead of a broken button. */}
-            {project.link ? (
+           {/* No dead links: only render a link if one actually exists in the data. Otherwise render nothing. */}
+            {project.link && (
               <a href={project.link} className={styles.link} target="_blank" rel="noreferrer">
                 View project
               </a>
-            ) : (
-              <span className={styles.noLink}>No live link yet</span>
             )}
           </article>
         ))}

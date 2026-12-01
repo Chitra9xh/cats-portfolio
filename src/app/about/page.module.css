@@ -1,20 +1,20 @@
 .main {
   flex: 1;
-  width: 100%;
-  max-width: 760px;
+  width: calc(100% - 40px);
+  max-width: var(--container);
   margin: 0 auto;
-  padding: 24px 20px 64px;
+  padding: 24px 0 64px;
 }
 .h1 {
   font-family: var(--font-pixel, "Geist Pixel", monospace);
   font-size: 20px;
   line-height: 1.5;
-  color: #e0a458;
+  color: var(--accent);
   margin: 32px 0 24px;
 }
 
 .bio {
-  color: #d8d8d8;
+  color: var(--ink-soft);
   font-size: 16px;
   line-height: 1.7;
 }
@@ -30,7 +30,7 @@
 .h2 {
   font-family: var(--font-pixel, "Geist Pixel", monospace);
   font-size: 15px;
-  color: #8fae52;
+  color: var(--accent-2);
   margin: 0 0 16px;
 }
 
@@ -41,9 +41,9 @@
 }
 
 .entry {
-  background: #1c1f28;
-  border: 2px solid #0a0b0e;
-  box-shadow: 4px 4px 0 #0a0b0e;
+  background: var(--surface);
+  border: 2px solid var(--line);
+  box-shadow: 4px 4px 0 var(--line-strong);
   padding: 16px;
 }
 
@@ -57,16 +57,16 @@
 
 .entryRole {
   font-weight: 600;
-  color: #f0f0f0;
+  color: var(--ink);
 }
 
 .entryPeriod {
-  color: #9a9a9a;
+  color: var(--ink-dim);
   font-size: 14px;
 }
 
 .entryOrg {
-  color: #e0a458;
+  color: var(--accent);
   font-size: 14px;
   margin-bottom: 10px;
 }
@@ -74,7 +74,7 @@
 .entry ul {
   margin: 0;
   padding-left: 18px;
-  color: #c8c8c8;
+  color: var(--ink-soft);
   font-size: 14px;
   line-height: 1.6;
 }
@@ -86,19 +86,19 @@
 }
 
 .skillGroup {
-  border-left: 3px solid #8fae52;
+  border-left: 3px solid var(--accent-2);
   padding-left: 12px;
 }
 
 .skillCategory {
   font-family: var(--font-pixel, "Geist Pixel", monospace);
   font-size: 12px;
-  color: #8fae52;
+  color: var(--accent-2);
   margin-bottom: 6px;
 }
 
 .skillList {
-  color: #c8c8c8;
+  color: var(--ink-soft);
   font-size: 14px;
   line-height: 1.6;
 }

@@ -1,6 +1,6 @@
 .nav {
   width: 100%;
-  max-width: 760px;
+  max-width: var(--container);
   margin: 0 auto;
   padding: 12px 0;
 }
@@ -17,29 +17,29 @@
 .tab {
   display: block;
   text-align: center;
-  padding: 10px 8px;
+  padding: 14px 8px;
   font-family: var(--font-pixel, "Geist Pixel", monospace);
   font-size: 13px;
-  color: #e6e6e6;
+  color: var(--ink);
   text-decoration: none;
-  background: #1c1f28;
-  border: 2px solid #0a0b0e;
-  box-shadow: 3px 3px 0 #0a0b0e;
+  background: var(--surface);
+  border: 2px solid var(--line);
+  box-shadow: 3px 3px 0 var(--line-strong);
 }
 
 .tab:hover {
-  color: #14161c;
-  background: #8fae52;
+  color: var(--bg);
+  background: var(--accent-2);
 }
 
 .tab:focus-visible {
-  outline: 2px solid #e0a458;
+  outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 
 .active {
-  color: #14161c;
-  background: #e0a458;
+  color: var(--bg);
+  background: var(--accent);
 }
 
 @media (max-width: 719px) {
