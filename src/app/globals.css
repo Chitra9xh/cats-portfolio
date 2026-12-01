@@ -68,8 +68,8 @@ body {
   flex-direction: column;
   background-color: var(--bg);
   background-image:
-    linear-gradient(color-mix(in srgb, var(--line) 40%, transparent) 1px, transparent 1px),
-    linear-gradient(90deg, color-mix(in srgb, var(--line) 40%, transparent) 1px, transparent 1px);
+    linear-gradient(color-mix(in srgb, var(--line) 20%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--line) 20%, transparent) 1px, transparent 1px);
   background-size: 32px 32px;
   color: var(--ink);
   font-family: var(--font-body);
