@@ -25,6 +25,12 @@ export const contactLinks: ContactLink[] = [
     href: "https://linkedin.com/in/chitra9xh",
   },
   {
+    kind: "other",
+    label: "GitHub",
+    value: "github.com/Chitra9xh",
+    href: "https://github.com/Chitra9xh",
+  },
+  {
     kind: "instagram",
     label: "Instagram",
     value: "@chitra9xh",

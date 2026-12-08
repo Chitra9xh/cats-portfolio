@@ -15,20 +15,20 @@ export interface ExperienceEntry {
 
 export const experience: ExperienceEntry[] = [
   {
-    role: "Freelance / Intern",
+    role: "Freelance Developer (Intern)",
     org: "The Eye Wear Project",
-    period: "June 2026 – Present",
+    period: "June 2026 – November 2026",
     bullets: [
-      "Building a web-based virtual try-on application for eyewear",
-      "Modeling custom 3D glasses assets in Blender",
+      "Built a web-based virtual try-on application for eyewear",
+      "Modeled custom 3D glasses assets in Blender",
     ],
   },
   {
-    role: "Freelance / Intern",
+    role: "Freelance Developer (Intern)",
     org: "Shyara Tech Solution (OPC) Pvt. Ltd.",
-    period: "June 2026 – Present",
+    period: "June 2026 – September 2026",
     bullets: [
-      "Built optimized multiplayer web games with real-time state sync for 2–6 concurrent players",
+      "Built optimized multiplayer web games (Shadow Fight 2 and F1 Racing) with real-time state sync for 2–6 concurrent players",
       "Built customizable wedding templates in Figma, integrated for the web",
     ],
   },
@@ -46,7 +46,7 @@ export const volunteer: VolunteerEntry[] = [
     role: "Community Lead",
     org: "Developer Student Clubs — VR-AR-MR, Guna",
     period: "June 2024 – Present",
-    bullets: ["Contributed to club projects: VR Golf, AR Escape Room, AR Dart Shooter, AR Zombie Shooter"],
+    bullets: ["Contributed as Secretary to leadership and club projects: VR Golf, AR Escape Room, AR Dart Shooter, AR Zombie Shooter, AR Dare Tiles"],
   },
   {
     role: "Community Lead",
@@ -57,8 +57,28 @@ export const volunteer: VolunteerEntry[] = [
 ];
 
 export const skills = {
-  Languages: ["Python", "C", "C++", "C#", "SQL", "Java"],
-  Frameworks: ["8th Wall", "XR Interaction Toolkit", "Scikit-learn", "TensorFlow", "AR Core"],
-  Tools: ["Vuforia", "Docker", "Git", "MySQL", "Figma"],
-  Platforms: ["Linux", "Web", "Windows", "Arduino", "Raspberry Pi", "AWS", "Blender"],
+  Languages: ["Python", "C", "C++", "C#", "SQL", "Java", "JavaScript"],
+  "XR / Engines": ["Unity3D", "WebXR", "8th Wall", "XR Interaction Toolkit", "ARCore", "Vuforia", "Meta Quest (Oculus)"],
+  "3D / CAD": ["Blender", "CAD", "3D Modeling", "Plugin Development", "3D Asset Optimization"],
+  "XR Skills": ["Image / Plane Tracking", "Spatial Measurement", "VR Game Development", "Physics Simulation", "AR Navigation"],
+  Tools: ["Docker", "Git", "MySQL", "Figma", "DaVinci Resolve", "After Effects"],
+  Platforms: ["Linux", "Web", "Windows", "Arduino", "Raspberry Pi", "AWS"],
+  "Soft Skills": ["Leadership", "Event Management", "Public Speaking", "Time Management"],
+  "ML Frameworks": ["Scikit-learn", "TensorFlow"],
 };
+
+export const education: ExperienceEntry = {
+  role: "B.Tech — Computer Science (AI & ML)",
+  org: "Jaypee University of Engineering and Technology, M.P., India",
+  period: "July 2024 – June 2028",
+  bullets: [
+    "GPA: 7.5/10",
+    "Coursework: Advanced Programming (Python, Java, C, C++), Data Structures, Analysis of Algorithms, Artificial Intelligence, Machine Learning, Networking, Databases",
+  ],
+};
+
+export const achievements = [
+  "Won two hackathons in six days at JECRC University and Jaypee University — October 2026",
+  "Selected for SIH 2025 Internal Round with DharohAR (Problem Statement 25052) — September 2025",
+  "Won two national-level exhibitions with NCERT AR in Bhopal and Jabalpur",
+];
