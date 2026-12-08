@@ -1,5 +1,5 @@
 import Nav from "@/components/Nav";
-import { bio, experience, volunteer, skills } from "@/lib/about-data";
+import { bio, experience, volunteer, skills, education, achievements } from "@/lib/about-data";
 import styles from "./page.module.css";
 
 export default function AboutPage() {
@@ -15,6 +15,20 @@ export default function AboutPage() {
         ))}
       </section>
       
+      <section className={styles.section}>
+        <h2 className={styles.h2}>Education</h2>
+        <div className={styles.entry}>
+          <div className={styles.entryHead}>
+            <span className={styles.entryRole}>{education.role}</span>
+            <span className={styles.entryPeriod}>{education.period}</span>
+          </div>
+          <div className={styles.entryOrg}>{education.org}</div>
+          <ul>
+            {education.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}
+          </ul>
+        </div>
+      </section>
+
       <section className={styles.section}>
         <h2 className={styles.h2}>Skills</h2>
         <div className={styles.skillsGrid}>
@@ -44,6 +58,15 @@ export default function AboutPage() {
               </ul>
             </div>
           ))}
+        </div>
+      </section>
+
+      <section className={styles.section}>
+        <h2 className={styles.h2}>Achievements</h2>
+        <div className={styles.entry}>
+          <ul>
+            {achievements.map((achievement) => <li key={achievement}>{achievement}</li>)}
+          </ul>
         </div>
       </section>
 

@@ -25,14 +25,90 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    "name": "AR Glasses & Furniture Placement",
+    "tagline": "Virtual eyewear and spatial furniture visualization",
+    "description": "AR glasses experience with virtual furniture placement for spatial visualization in real-world environments.",
+    "techStack": [
+      "AR",
+      "Spatial Placement",
+      "MediaPipe"
+    ],
+    "status": "completed",
+    "link": "https://ju-hack.vercel.app"
+  },
+  {
     name: "NCERT AR — Interactive 3D Study Companion",
     tagline: "Augmented reality study tool for NCERT textbook diagrams",
     description:
       "Educational AR app that augments NCERT diagrams with interactive 3D models via image-target and plane-tracking, with rotation, zoom, multi-model placement, and an in-app AR physics calculator.",
-    techStack: ["Unity3D", "C#", "Vuforia", "AR Core", "3D Modeling"],
+    techStack: ["Unity3D", "C#", "Vuforia", "ARCore", "3D Modeling"],
     status: "completed",
     statusLabel: "Won 2 national exhibitions",
     link: null,
+  },
+  {
+    "name": "Oculus & AR Physics Simulations",
+    "tagline": "Immersive physics learning",
+    "description": "Interactive extended reality simulations to explore and visualize physics concepts in immersive 3D environments.",
+    "techStack": [
+      "Oculus",
+      "AR",
+      "Physics Simulation",
+      "3D Interaction"
+    ],
+    "status": "completed",
+    "link": null
+  },
+  {
+    "name": "Oculus-Controlled Car",
+    "tagline": "XR control of a physical car",
+    "description": "Developed an Oculus-based control interface for remotely operating a physical car.",
+    "techStack": [
+      "Meta Quest (Oculus)",
+      "XR Input",
+      "Raspberry Pi 5",
+      "BrickPi",
+      "EV3 Components"
+    ],
+    "status": "completed",
+    "link": null
+  },
+  {
+    "name": "AR-Based Navigation",
+    "tagline": "Visual wayfinding in augmented reality",
+    "description": "AR navigation experience providing visual directional guidance in real-world environments.",
+    "techStack": [
+      "AR",
+      "Spatial Navigation",
+      "Visual Wayfinding"
+    ],
+    "status": "completed",
+    "link": null
+  },
+  {
+    "name": "Oculus Flight Simulator",
+    "tagline": "Immersive virtual flight",
+    "description": "Flight simulation experience with virtual aircraft controls and 3D flight environments.",
+    "techStack": [
+      "Oculus",
+      "3D Simulation",
+      "Virtual Controls"
+    ],
+    "status": "completed",
+    "link": null
+  },
+  {
+    "name": "NLP-Based Text-to-3D Model Generation",
+    "tagline": "Natural language-driven 3D modeling",
+    "description": "Natural language-driven 3D model generation project with CAD and Blender plugin integration.",
+    "techStack": [
+      "CAD",
+      "Blender Plugin",
+      "NLP"
+    ],
+    "status": "completed",
+    "statusLabel": "Project",
+    "link": null
   },
   {
     name: "WebAR ID Card",
@@ -48,7 +124,7 @@ export const projects: Project[] = [
     tagline: "Real-world distance measurement in AR",
     description:
       "Utility AR app that calculates real-world distance between two user-marked points in physical space using plane tracking.",
-    techStack: ["Unity3D", "C#", "AR Core", "Plane Tracking"],
+    techStack: ["Unity3D", "C#", "ARCore", "Plane Tracking"],
     status: "completed",
     link: null,
   },
@@ -65,8 +141,8 @@ export const projects: Project[] = [
     name: "DharohAR — Heritage Exploration in AR",
     tagline: "AR reconstructions of historical monuments",
     description:
-      "AR app overlaying 3D historical monument reconstructions onto real environments, using chunk-based asset loading and caching for mobile optimization.",
-    techStack: ["Unity 2022", "C#", "AR Core", "AWS", "3D Optimization"],
+      "AR app overlaying 3D historical monument reconstructions onto real environments, using chunk-based asset loading and caching for mobile optimization. Selected for SIH 2025 Internal Round (Problem Statement 25052).",
+    techStack: ["Unity 2022", "C#", "ARCore", "AWS", "Rufus", "3D Optimization"],
     status: "selected",
     statusLabel: "Selected — SIH 2025 Internal Round",
     link: null,
